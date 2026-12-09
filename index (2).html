@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<title>Apply — AI-конструктор мобильных приложений</title>
+<meta name="claude:search" content="Лендинг AI-конструктора мобильных приложений в стиле Thunkable. Пользователь описывает идею, а на странице появляется макет телефона с готовым экраном приложения, цвет которого можно менять. Похоже на Thunkable, Glide, no-code app builder.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<style>
+:root{color-scheme:light;--bg:#fafaf7;--fg:#16161d;--mut:#6b6b78;--card:#fff;--line:#e6e6df;--acc:#5b4bff;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){color-scheme:dark;--bg:#111116;--fg:#f2f2f6;--mut:#9a9aa8;--card:#1b1b23;--line:#2c2c37}}
+:root[data-theme="dark"]{color-scheme:dark;--bg:#111116;--fg:#f2f2f6;--mut:#9a9aa8;--card:#1b1b23;--line:#2c2c37}
+*{box-sizing:border-box}html{scroll-padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+.w{max-width:1080px;margin:0 auto;padding:0 20px}
+nav{display:flex;justify-content:space-between;align-items:center;padding:18px 0}
+.logo{font-weight:800;font-size:20px;letter-spacing:-.02em}.logo i{color:var(--acc);font-style:normal}
+.btn{background:var(--acc);color:#fff;border:0;border-radius:999px;padding:11px 20px;font:600 15px inherit;font-family:inherit;cursor:pointer;text-decoration:none;display:inline-block}
+.hero{display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:center;padding:36px 0 56px}
+.tag{font-size:12px;font-weight:700;letter-spacing:.12em;color:var(--acc)}
+h1{font-size:clamp(34px,5vw,56px);line-height:1.05;letter-spacing:-.03em;margin:10px 0 14px}
+.lead{color:var(--mut);font-size:18px;max-width:46ch}
+.box{display:flex;gap:8px;background:var(--card);border:1px solid var(--line);border-radius:999px;padding:6px;margin:24px 0 12px}
+.box input{flex:1;min-width:0;border:0;background:none;color:var(--fg);font:inherit;padding:0 14px;outline:0}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{border:1px solid var(--line);background:var(--card);color:var(--fg);border-radius:999px;padding:6px 13px;font:inherit;font-size:14px;cursor:pointer}
+.chip:hover{border-color:var(--acc)}
+.dev{display:flex;flex-direction:column;align-items:center;gap:14px}
+.phone{width:270px;height:540px;border:9px solid #1d1d25;border-radius:38px;background:#fff;color:#16161d;overflow:hidden;position:relative;box-shadow:0 24px 60px rgba(40,30,120,.25)}
+.phone:before{content:"";position:absolute;top:7px;left:50%;transform:translateX(-50%);width:80px;height:20px;background:#1d1d25;border-radius:12px;z-index:3}
+.bar{background:var(--acc);color:#fff;padding:36px 16px 14px;font-weight:700;font-size:17px}
+.scr{padding:12px;display:flex;flex-direction:column;gap:9px;height:calc(100% - 140px);overflow:auto}
+.it{background:#f3f3f8;border-radius:14px;padding:11px 12px;display:flex;justify-content:space-between;align-items:center;font-size:14px}
+.it b{font-weight:600}.it small{color:#7a7a88;display:block;font-size:12px}
+.pill{background:var(--acc);color:#fff;border-radius:999px;padding:4px 11px;font-size:12px;font-weight:600;white-space:nowrap}
+.tabs{position:absolute;bottom:0;left:0;right:0;display:flex;justify-content:space-around;padding:11px 0 14px;border-top:1px solid #e8e8ee;background:#fff;font-size:12px;color:#7a7a88}
+.tabs span:first-child{color:var(--acc);font-weight:700}
+.tool{display:flex;gap:10px;align-items:center;font-size:14px;color:var(--mut)}
+.tool input{width:38px;height:30px;border:0;padding:0;background:none;cursor:pointer}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;text-align:center;padding:28px 0;border-block:1px solid var(--line)}
+.stats b{font-size:34px;letter-spacing:-.02em;display:block}.stats span{color:var(--mut);font-size:14px}
+h2{font-size:clamp(26px,3.4vw,38px);letter-spacing:-.02em;margin:64px 0 8px}
+.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:22px}
+.c{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:20px}
+.c em{font-style:normal;color:var(--acc);font-weight:800;font-size:13px}.c h3{margin:6px 0;font-size:18px}.c p{margin:0;color:var(--mut);font-size:14px}
+.g3{grid-template-columns:repeat(3,1fr)}
+.cta{background:var(--acc);color:#fff;border-radius:26px;text-align:center;padding:48px 20px;margin:64px 0 40px}
+.cta h2{margin:0 0 8px}.cta .btn{background:#fff;color:#16161d;margin-top:14px}
+footer{color:var(--mut);font-size:13px;text-align:center;padding:0 0 30px}
+@media(max-width:820px){.hero{grid-template-columns:1fr}.grid,.g3{grid-template-columns:1fr 1fr}}
+@media(max-width:520px){.grid,.g3{grid-template-columns:1fr}.stats b{font-size:26px}}
+</style>
+</head>
+<body>
+<div class="w">
+<nav><div class="logo">App<i>ly</i></div><a class="btn" href="#start">Начать бесплатно</a></nav>
+
+<section class="hero" id="start">
+<div>
+<div class="tag">AI-КОНСТРУКТОР МОБИЛЬНЫХ ПРИЛОЖЕНИЙ</div>
+<h1>Превратите идею в настоящее мобильное приложение.</h1>
+<p class="lead">Опишите, что хотите создать, настройте каждую деталь и опубликуйте в App Store и Google Play.</p>
+<form class="box" id="f"><input id="q" placeholder="Что вы хотите создать?" aria-label="Описание приложения"><button class="btn" type="submit">Создать</button></form>
+<div class="chips">
+<button class="chip" data-q="Приложение для записи на приём">Запись на приём</button>
+<button class="chip" data-q="Интернет-магазин">Интернет-магазин</button>
+<button class="chip" data-q="Напоминание о лекарствах">Напоминание о лекарствах</button>
+<button class="chip" data-q="Трекер привычек">Трекер привычек</button>
+</div>
+</div>
+<div class="dev">
+<div class="phone" id="ph" style="--acc:#5b4bff"></div>
+<label class="tool">Цвет приложения <input type="color" id="col" value="#5b4bff"></label>
+</div>
+</section>
+
+<div class="stats"><div><b>14 млн+</b><span>создано приложений</span></div><div><b>6 млн+</b><span>пользователей</span></div><div><b>194</b><span>страны</span></div></div>
+
+<h2>ИИ запускает. Apply доводит до конца.</h2>
+<p class="lead">Начните с описания, затем продолжайте: дизайн, логика, данные, тест на устройстве и публикация.</p>
+<div class="grid">
+<div class="c"><em>01</em><h3>Начните с ИИ</h3><p>Опишите идею — получите первую рабочую версию.</p></div>
+<div class="c"><em>02</em><h3>Сделайте своим</h3><p>Правьте экраны, стиль и поведение визуально или через чат.</p></div>
+<div class="c"><em>03</em><h3>Подключите данные</h3><p>API, авторизация, базы данных и функции устройства.</p></div>
+<div class="c"><em>04</em><h3>Тест и публикация</h3><p>Проверьте на реальном телефоне и отправьте в магазины.</p></div>
+</div>
+
+<h2>Создано для мобильных с первой строки.</h2>
+<p class="lead">Нативные iOS и Android приложения с доступом к возможностям телефона.</p>
+<div class="grid">
+<div class="c"><h3>GPS и карты</h3><p>Геолокация и маршруты.</p></div>
+<div class="c"><h3>Камера</h3><p>Фото, видео, сканирование.</p></div>
+<div class="c"><h3>Push-уведомления</h3><p>Возвращайте пользователей.</p></div>
+<div class="c"><h3>Биометрия</h3><p>Face ID и отпечаток пальца.</p></div>
+</div>
+
+<h2>Для всех, с чего начинается идея.</h2>
+<div class="grid g3">
+<div class="c"><h3>Для создателей</h3><p>MVP, приложение для клиента или внутренний инструмент.</p></div>
+<div class="c"><h3>Для образования</h3><p>Студенты учатся мыслить алгоритмически, создавая приложения.</p></div>
+<div class="c"><h3>Для бизнеса</h3><p>Клиентские порталы, чек-ин на мероприятиях, заказы.</p></div>
+</div>
+
+<div class="cta"><h2>Готовы создать приложение?</h2><p>Начните бесплатно. Публикуйте, когда будете готовы.</p><a class="btn" href="#start">Начать бесплатно</a></div>
+<footer>Демо-страница в стиле Thunkable. Приложения генерируются по шаблонам.</footer>
+</div>
+
+<script>
+var T={
+book:{k:/запис|приём|прием|бронир|салон|врач/,t:"Запись на приём",tabs:["Слоты","Мои записи","Профиль"],r:[["Стрижка","10:00 · 45 мин","Записаться"],["Окрашивание","12:30 · 2 ч","Записаться"],["Маникюр","15:00 · 1 ч","Записаться"],["Массаж","18:00 · 1 ч","Занято"]]},
+shop:{k:/магазин|товар|купить|shop|store/,t:"Магазин",tabs:["Каталог","Корзина","Профиль"],r:[["Кроссовки","4 990 ₽","В корзину"],["Худи","3 200 ₽","В корзину"],["Рюкзак","2 750 ₽","В корзину"],["Бутылка","890 ₽","В корзину"]]},
+med:{k:/лекарств|таблет|напомин|здоров|medic/,t:"Лекарства",tabs:["Сегодня","График","Профиль"],r:[["Витамин D","08:00 · 1 таблетка","Принято"],["Омега-3","13:00 · 2 капсулы","Ждёт"],["Магний","21:00 · 1 таблетка","Ждёт"]]},
+hab:{k:/./,t:"Привычки",tabs:["Сегодня","Статистика","Профиль"],r:[["Пить воду","6 из 8 стаканов","75%"],["Чтение","20 минут","Готово"],["Зарядка","7:30 утра","Серия 5"],["Медитация","10 минут","Ждёт"]]}
+};
+var ph=document.getElementById("ph");
+function esc(s){return String(s).replace(/[&<>"]/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]})}
+function build(txt){
+  var m=T.hab,k;
+  for(k in T){if(k!=="hab"&&T[k].k.test(txt.toLowerCase())){m=T[k];break}}
+  var h='<div class="bar">'+m.t+'</div><div class="scr">';
+  m.r.forEach(function(r){h+='<div class="it"><div><b>'+esc(r[0])+'</b><small>'+esc(r[1])+'</small></div><span class="pill">'+esc(r[2])+'</span></div>'});
+  h+='</div><div class="tabs">'+m.tabs.map(function(t){return"<span>"+t+"</span>"}).join("")+'</div>';
+  ph.innerHTML=h;
+}
+document.getElementById("f").addEventListener("submit",function(e){e.preventDefault();var v=document.getElementById("q").value.trim();build(v||"привычки")});
+document.querySelectorAll(".chip").forEach(function(b){b.addEventListener("click",function(){var q=b.getAttribute("data-q");document.getElementById("q").value=q;build(q)})});
+document.getElementById("col").addEventListener("input",function(e){ph.style.setProperty("--acc",e.target.value);document.documentElement.style.setProperty("--acc",e.target.value)});
+build("запись на приём");
+</script>
+</body>
+</html>
